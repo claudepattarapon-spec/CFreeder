@@ -1,3 +1,4 @@
+#include <Arduino.h>
 // CFreeder - บอร์ดหลัก (ESP32): เซอร์โวจ่ายอาหาร + ปั๊มน้ำ
 // ไลบรารี: ESP32Servo, ArduinoJson (v7)  | Board: ESP32 Dev Module
 #include <WiFi.h>

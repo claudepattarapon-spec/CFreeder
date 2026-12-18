@@ -1,3 +1,4 @@
+#include <Arduino.h>
 // CFreeder - ESP32-CAM (AI Thinker): อัปโหลดภาพล่าสุดขึ้น Supabase Storage ทุก ~2.5 วิ
 // Board: AI Thinker ESP32-CAM  | ไลบรารี: ArduinoJson (v7)
 #include <WiFi.h>
