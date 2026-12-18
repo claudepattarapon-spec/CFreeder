@@ -1,6 +1,6 @@
 // ใส่ค่าจาก Supabase Dashboard > Project Settings > API
 // anon key ออกแบบมาให้เปิดเผยในเว็บได้ (ความปลอดภัยอยู่ที่ RLS ใน supabase/schema.sql)
-export const SUPABASE_URL = 'https://YOUR-PROJECT.supabase.co';
+export const SUPABASE_URL = 'https://ihdvvpnulgctjutqgqno.supabase.co';
 export const SUPABASE_ANON_KEY = 'YOUR-ANON-KEY';
 
 // เครื่องไม่ติดต่อเกินกี่วินาทีถือว่าออฟไลน์
