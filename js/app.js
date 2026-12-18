@@ -29,6 +29,7 @@ sb.auth.onAuthStateChange((ev, s) => {
   session = s;
   if (ev === 'PASSWORD_RECOVERY') return go('reset');
   if (ev === 'SIGNED_OUT') go('login');
+  if (ev === 'SIGNED_IN' && route() === 'login') go('home');
 });
 window.addEventListener('hashchange', render);
 
