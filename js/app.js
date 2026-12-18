@@ -144,7 +144,7 @@ async function viewLogin() {
             email = data;
           }
           const { error } = await sb.auth.signInWithPassword({ email, password: p });
-          if (error) return draw(t('login.errBad'));
+          if (error) return draw(/confirm/i.test(error.message) ? t('login.errConfirm') : t('login.errBad'));
         }
       } finally { if (btn) btn.disabled = false; }
     };
